@@ -12,4 +12,4 @@ BS Computer Science student at SZABIST | Interested in software development, dat
 Java · Python · SQL Server · Data Structures & Algorithms · Figma
 
 ## Connect
-[LinkedIn](your-linkedin-url) · menkahotwani446@gmail.com
+[LinkedIn](linkedin.com/in/menka-hotwani-a245303a8) · menkahotwani446@gmail.com
